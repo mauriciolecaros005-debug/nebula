@@ -19,6 +19,7 @@
     }
 
     .avatar {
+      animation: blink 5s infinite;
       width: min(80vw, 340px);
       height: min(80vw, 340px);
       border-radius: 50%;
@@ -35,6 +36,18 @@
     p {
       color: #cbd5e1;
     }
+    y
+    @keyframes blink {
+  0%, 94%, 100% {
+    transform: scaleY(1);
+  }
+  96% {
+    transform: scaleY(0.08);
+  }
+  98% {
+    transform: scaleY(1);
+  }
+}
   </style>
 </head>
 <body>
