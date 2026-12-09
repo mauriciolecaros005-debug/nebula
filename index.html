@@ -18,22 +18,18 @@
       text-align: center;
     }
 
-    h1 {
-      color: #a5d8ff;
-      letter-spacing: 5px;
-    }
-
     .avatar {
-      width: 220px;
-      height: 220px;
+      width: min(80vw, 340px);
+      height: min(80vw, 340px);
       border-radius: 50%;
       border: 3px solid #83c5ff;
       box-shadow: 0 0 35px #398cff;
-      background: linear-gradient(145deg, #253c70, #11152e);
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      font-size: 75px;
+      object-fit: cover;
+    }
+
+    h1 {
+      color: #a5d8ff;
+      letter-spacing: 5px;
     }
 
     p {
@@ -42,7 +38,7 @@
   </style>
 </head>
 <body>
-  <div class="avatar">✧</div>
+  <img class="avatar" src="nebula.png" alt="Rostro de NÉBULA">
   <h1>NÉBULA</h1>
   <p>Hola, estoy despertando. ¿Hablamos?</p>
 </body>
